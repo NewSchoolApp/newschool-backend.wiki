@@ -24,12 +24,9 @@ secret:NEWSCHOOL@FRONTSECRET
 
 Lembrando...
 Client credentials tem que ir via header
-vocês primeiro tem que juntar o name e o secret e transformar em base64
-Tipo
-NEWSCHOOL@FRONT:NEWSCHOOL@FRONTSECRET
+vocês primeiro tem que juntar o name e o secret: NEWSCHOOL@FRONT:NEWSCHOOL@FRONTSECRET
 
-E transforma isso em base64
-Que vai gerar isso: TkVXU0NIT09MQEZST05UOk5FV1NDSE9PTEBGUk9OVFNFQ1JFVA==
+E transforma isso em base64 que vai gerar isso: TkVXU0NIT09MQEZST05UOk5FV1NDSE9PTEBGUk9OVFNFQ1JFVA==
 
 Aí o header tem que ir com o type na frente, o type do client credentials é Basic
 Então na hora de montar o header, tem que ir assim

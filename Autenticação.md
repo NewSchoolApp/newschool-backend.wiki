@@ -3,7 +3,7 @@ Pra se autenticar, precisa de alguns passos:
 * Precisamos adicionar no banco um client credentials, que é composto de name e secret. Passamos esse name e Secret para a aplicação que vai se autenticar
 * Essa aplicação na hora de se autenticar, precisa juntar o name e o secret assim “name:secret” e transformar essa junção em base64
 * Passa via Authorization header
-* Se o grant_type for “client_credentials”, apenas validamos o name e o secret que foi mandado para nós para saber se existe um client credentials com esse name e secret
+* Se o grant_type for “client_credentials”, apenas validamos o name e o secret que foi mandado para saber se existe um client credentials com esse name e secret
 * Se for tipo password, validamos além do client credentials, também o username e o password do usuário que foi mandado.
 
 ### Usuários em DEV

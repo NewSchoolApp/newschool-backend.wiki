@@ -18,9 +18,9 @@ mandar esse quando for **login de usuário**:
 name: NEWSCHOOL@FRONT
 secret:NEWSCHOOL@FRONTSECRET
 
-mandar esse quando for pra troca de senha:
-name: NEWSCHOOL@FRONT_CHANGE_PASSWORD
-secret:NEWSCHOOL@FRONTSECRET 
+Caso precise fazer uma requisição sem que tenha um usuário logado (como esqueci minha senha):
+name: NEWSCHOOL@EXTERNALSECRET
+secret:NEWSCHOOL@EXTERNAL
 
 Lembrando...
 Client credentials tem que ir via header

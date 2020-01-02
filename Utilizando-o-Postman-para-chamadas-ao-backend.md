@@ -62,3 +62,5 @@ ou
 ![use global variable as bearer token](https://i.imgur.com/llyXcwN.png)
 
 6. Dentro do seu postman, clique em importar e selecione importar pelo link (https://www.getpostman.com/collections/ad3843967673522feddc). Isso irá criar uma nova coleção chamada New School.
+
+Swagger do projeto: https://newschoolbrapi-dev.herokuapp.com/swagger/

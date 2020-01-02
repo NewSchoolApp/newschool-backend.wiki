@@ -52,8 +52,13 @@ ou
 
 5. Para facilitar o uso, estou compartilhar a collection do postman, onde o token é armazenado em uma variável global e já enviado nos demais endpoint. Se precisar criar um novo endpoint, é somente seguir o modelo do api/v1/user.
 
+`var data = JSON.parse(responseBody);`
+
+`postman.clearGlobalVariable("_token");`
+
+`postman.setGlobalVariable("_token", data.accessToken);`
+
 ![store token in global variable](https://i.imgur.com/aPp5B1Y.png)
 ![use global variable as bearer token](https://i.imgur.com/llyXcwN.png)
 
-6. Dentro do seu postman, clique em importar e selecione importar pelo link. Isso irá criar uma nova coleção chamada New School.
-[https://www.getpostman.com/collections/ad3843967673522feddc](postman collection)
+6. Dentro do seu postman, clique em importar e selecione importar pelo link (https://www.getpostman.com/collections/ad3843967673522feddc). Isso irá criar uma nova coleção chamada New School.
